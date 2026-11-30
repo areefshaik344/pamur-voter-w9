@@ -553,11 +553,15 @@ header .row button{border-radius:999px;padding:8px 12px;font-size:13px;font-weig
 
 <style>
 /* v8.19 single row filters + kebab menu */
-#chipsf{overflow:visible!important;flex-wrap:nowrap!important;display:flex!important;align-items:center!important;gap:4px!important;width:100%!important}
-#chipsf select{height:38px!important;min-height:38px!important;font-size:12px!important;font-weight:600!important;border-radius:999px!important;padding:0 4px!important;min-width:0!important;text-overflow:ellipsis!important;white-space:nowrap!important;overflow:hidden!important}
-#chipsf #view{flex:0 0 auto!important}
-#chipsf #fam{flex:1 1 0!important;min-width:0!important}
-#chipsf #mkf{flex:1 1 0!important;min-width:0!important}
+#chipsf{overflow-x:auto!important;overflow-y:visible!important;flex-wrap:nowrap!important;display:flex!important;align-items:center!important;gap:5px!important;width:100%!important;-webkit-overflow-scrolling:touch!important;scrollbar-width:none!important;padding:2px 0!important}
+#chipsf::-webkit-scrollbar{display:none!important}
+#chipsf select{height:36px!important;min-height:36px!important;font-size:12px!important;font-weight:700!important;border-radius:999px!important;padding:0 8px!important;border:1px solid var(--bd)!important;background:var(--card)!important;color:var(--fg)!important;box-shadow:0 1px 2px rgba(0,0,0,0.04)!important}
+#chipsf #view{flex:0 0 auto!important;width:96px!important}
+#chipsf #fam{flex:1 0 100px!important;min-width:90px!important}
+#chipsf #mkf{flex:1 0 100px!important;min-width:90px!important}
+#chipsf #frst{flex:0 0 36px!important;width:36px!important;height:36px!important;border-radius:50%!important}
+#chipsf .kwrap{flex:0 0 36px!important}
+#chipsf #kb{width:36px!important;height:36px!important;border-radius:50%!important}
 .kwrap{position:relative;flex:0 0 38px!important;display:inline-flex}
 #kb{width:38px!important;height:38px!important;min-height:38px!important;border-radius:50%;padding:0;background:var(--card);border:1px solid var(--bd);color:var(--fg);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
 #kb svg{width:18px;height:18px;fill:currentColor}
