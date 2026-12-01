@@ -570,7 +570,7 @@ header .row button{border-radius:999px;padding:8px 12px;font-size:13px;font-weig
 #chipsf select{height:36px!important;min-height:36px!important;font-size:12px!important;font-weight:700!important;border-radius:999px!important;padding:0 8px!important;border:1px solid var(--bd)!important;background:var(--card)!important;color:var(--fg)!important;box-shadow:0 1px 2px rgba(0,0,0,0.04)!important}
 #chipsf #view{flex:0 0 auto!important;width:96px!important}
 #chipsf #fam{flex:1 0 100px!important;min-width:90px!important}
-#chipsf #mkf{flex:1 0 100px!important;min-width:90px!important}
+#mkf{display:none!important}
 #chipsf #frst{flex:0 0 36px!important;width:36px!important;height:36px!important;border-radius:50%!important}
 #chipsf .kwrap{flex:0 0 36px!important}
 #chipsf #kb{width:36px!important;height:36px!important;border-radius:50%!important}
@@ -641,7 +641,6 @@ setTimeout(function(){try{var p=gEl("gpin");if(p)p.focus()}catch(e){}},80)}
 <div class="row" id="chipsf">
 <select id="view"><option value="v">Voters</option><option value="h">By house</option><option value="f">By family</option></select>
 <select id="fam"><option value="">All families</option><option value="__none">Ungrouped</option><option value="__any">In a family</option></select>
-<select id="mkf"><option value="">All statuses</option><optgroup label="Status"><option value="d">Dead</option><option value="u">Duplicate</option><option value="o">Out of station</option><option value="t">Teacher</option><option value="any">Any marked</option><option value="none">Unmarked only</option></optgroup><optgroup label="Party"><option value="p">All parties</option><option value="pYCP">YCP</option><option value="pTDP">TDP</option><option value="pJSP">JSP</option><option value="pOthers">Others</option><option value="pHas">Has a party</option><option value="pNone">No party yet</option></optgroup><optgroup label="Caste"><option value="cMuslim">Muslim</option><option value="cArya Maratha">Arya Maratha</option><option value="cVysya">Vysya</option><option value="cReddy">Reddy</option><option value="cHindu">Hindu</option><option value="cChristian">Christian</option><option value="cOther">Other</option><option value="cHas">Has a caste</option><option value="cNone">No caste yet</option></optgroup></select>
 <button type="button" id="frst" aria-label="Reset filters" title="Reset filters"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg></button>
 <div class="kwrap">
 <button type="button" id="kb" aria-label="More actions" title="More actions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="19" r="2.2"/></svg></button>
@@ -656,6 +655,7 @@ setTimeout(function(){try{var p=gEl("gpin");if(p)p.focus()}catch(e){}},80)}
 </div>
 </div></div>
 <div class="row strow"><span class="stats" id="st"></span></div>
+<input type="hidden" id="mkf" value="">
 </header>
 <div class="wrap" id="out"></div>
 <div id="csvm" style="display:none"><div class="csvcard"><div class="csvtop"><b>Choose columns</b><button type="button" id="csvmx" aria-label="Close">&times;</button></div><div class="csvscope" id="csvscope"><label><input type="radio" name="csvtarget" value="filtered" checked id="csvsc_all"> All matches (<span id="csvsc_fcnt">0</span>)</label><label><input type="radio" name="csvtarget" value="selected" id="csvsc_sel"> Selected only (<span id="csvsc_scnt">0</span>)</label></div><div class="csvquick"><button type="button" id="csvall">All</button><button type="button" id="csvcontacts">Contacts</button><button type="button" id="csvbooth">Booth</button><button type="button" id="csvnone">None</button><span id="csvcnt"></span></div><div id="csvgrid" class="csvgrid"></div><button type="button" id="csvgo">Download Excel (All 5 Sheets)</button><button type="button" id="csvplain" style="margin-top:8px;background:none;border:none;color:#15803d;font:700 12px system-ui;cursor:pointer;text-decoration:underline">or Download plain CSV</button></div></div>
