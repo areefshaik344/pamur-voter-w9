@@ -833,7 +833,7 @@ const _oPill=_to>0?'<button type="button" class="cchip-n cchip-o'+(_mkVal==='cOt
 const _tu=D.filter(r=>!cst[r.s]).length,_cu=rows.filter(r=>!cst[r.s]).length;
 const _uPill=_tu>0?'<button type="button" class="cchip-n'+(_mkVal==='cNone'?' active':'')+'" id="ubadge" title="Filter No caste">No caste '+(rows.length===D.length?_tu:(_cu+'/'+_tu))+'</button>':'';
 const _cStrip='<div class="cstrip" id="cstrip">'+_allPill+_mPill+_vPill+_rPill+_amPill+_hPill+_chrPill+_oPill+_uPill+'</div>';
-$('st').innerHTML=_cStrip+'<div class="st-line">'+rows.length+' of '+D.length+' voters · '+rows.filter(r=>r.g==='M').length+'M '+rows.filter(r=>r.g==='F').length+'F</div><div class="st-line">'+names().length+' families · '+rows.filter(r=>{const m=flg[r.s]||{};return m.d||m.u||m.o||m.t}).length+' marked · '+(()=>{const pc={};rows.forEach(r=>{const p=pty[r.s];if(p)pc[p]=(pc[p]||0)+1});const a=Object.entries(pc).sort((x,y)=>y[1]-x[1]).slice(0,4).map(([k,v])=>esc(k)+' '+v);return a.length?'Party: '+a.join(' · '):''})()+'</div>';
+$('st').innerHTML=_cStrip+'<div class="st-line">'+rows.length+' of '+D.length+' voters · '+rows.filter(r=>r.g==='M').length+'M '+rows.filter(r=>r.g==='F').length+'F</div><div class="st-line">'+names().length+' families'+(()=>{const pc={};rows.forEach(r=>{const p=pty[r.s];if(p)pc[p]=(pc[p]||0)+1});const a=Object.entries(pc).sort((x,y)=>y[1]-x[1]).slice(0,4).map(([k,v])=>esc(k)+' '+v);return a.length?' · Party: '+a.join(' · '):''})()+'</div>';
 if($('cstrip'))$('cstrip').scrollLeft=_csScroll;
 const _togC=v=>{const f=$('mkf');f.value=(!v||f.value===v)?'':v;render()};
 if($('allcbadge'))$('allcbadge').onclick=()=>_togC('');
