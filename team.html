@@ -648,6 +648,8 @@ setTimeout(function(){try{var p=gEl("gpin");if(p)p.focus()}catch(e){}},80)}
 <button type="button" id="slipbtn">Voter slip</button>
 <button type="button" id="clr">Clear</button>
 <button type="button" id="rel" onclick="if(navigator.serviceWorker){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});}if(window.caches){caches.keys().then(ks=>ks.forEach(k=>caches.delete(k))).catch(()=>{});}setTimeout(()=>location.replace(location.pathname+'?v='+Date.now()+location.hash),80)">Reload app (fresh)</button>
+<button type="button" id="lo" class="klogout">Logout</button>
+</div>
 </div>
 </div>
 <div class="row" id="chipsf">
